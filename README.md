@@ -1,71 +1,428 @@
-# viktor-dev-assistant README
+# 🧩 Viktor Dev Assistant
 
-This is the README for your extension "viktor-dev-assistant". After writing up a brief description, we recommend including the following sections.
+### Персональний помічник розробника для Visual Studio Code
 
-## Features
+**Viktor Dev Assistant** — власне розширення для Visual Studio Code, яке об'єднує інструменти аналізу програмного коду, перевірки безпеки, SEO-аудиту та діагностики проєктів в одному інтерфейсі.
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+Мета проєкту — створити універсальний інструмент, який допомагає розробнику краще розуміти свій код, знаходити проблеми, оцінювати якість реалізації та контролювати стан вебпроєктів.
 
-For example if there is an image subfolder under your extension project workspace:
+\<p align="center">
+&#x20; \<img src="resources/icon.svg" alt="Viktor Dev Assistant" width="120">
+\</p>
 
-\!\[feature X\]\(images/feature-x.png\)
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Platform-Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/Platform-Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)" alt="Visual Studio Code">
+&#x20; \<img src="[https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)" alt="TypeScript">
+&#x20; \<img src="[https://img.shields.io/badge/Status-Active%20Development-2EA44F?style=for-the-badge](https://img.shields.io/badge/Status-Active%20Development-2EA44F?style=for-the-badge)" alt="Active Development">
+\</p>
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
-
-## Requirements
-
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
-
-## Extension Settings
-
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
-
-For example:
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
-
-## Known Issues
-
-Calling out known issues can help limit users opening duplicate issues against your extension.
-
-## Release Notes
-
-Users appreciate release notes as you update your extension.
-
-### 1.0.0
-
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
+\<p align="center">
+&#x20; \<a href="#-можливості">Можливості\</a> •
+&#x20; \<a href="#-архітектура-аналізу">Аналіз\</a> •
+&#x20; \<a href="#-встановлення">Встановлення\</a> •
+&#x20; \<a href="#-технології">Технології\</a> •
+&#x20; \<a href="#-розвиток-проєкту">Розвиток\</a>
+\</p>
 
 ---
 
-## Following extension guidelines
+## 📌 Зміст
 
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
+- [Про проєкт](#-про-проєкт)
+- [Можливості](#-можливості)
+- [Архітектура аналізу](#-архітектура-аналізу)
+- [Підтримувані технології](#-підтримувані-технології)
+- [Інтерфейс](#-інтерфейс)
+- [Встановлення](#-встановлення)
+- [Робота з розширенням](#-робота-з-розширенням)
+- [Технології](#-технології)
+- [Структура проєкту](#-структура-проєкту)
+- [Безпека та обмеження](#-безпека-та-обмеження)
+- [Плани розвитку](#-плани-розвитку)
+- [Повідомлення про проблеми](#-повідомлення-про-проблеми)
+- [Автор](#-автор)
 
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
+---
 
-## Working with Markdown
+## 🎯 Про проєкт
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+Viktor Dev Assistant створюється як незалежний інструмент для щоденної роботи з вебпроєктами у Visual Studio Code.
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+Замість використання окремих інструментів для кожного типу перевірки розширення об'єднує декілька напрямків аналізу в одній бічній панелі.
 
-## For more information
+Основний акцент зроблено на:
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+- 🔍 Виявленні потенційних проблем у програмному коді.
+- 🛡️ Пошуку небезпечних конструкцій.
+- 🌐 Перевірці важливих SEO-елементів.
+- 📁 Аналізі структури робочого простору.
+- 🧪 Використанні діагностики Visual Studio Code.
+- 📊 Зрозумілому представленні результатів перевірки.
 
-**Enjoy!**
+Проєкт розробляється поступово: функціональність розширюється, а інструменти аналізу вдосконалюються.
+
+---
+
+## 🚀 Можливості
+
+### 🔍 1. Аналіз програмного коду
+
+Інструмент перевірки вихідного коду, який допомагає виявляти потенційні помилки та проблемні конструкції.
+
+**HTML:**
+
+- Перевірка атрибута `lang`.
+- Перевірка кодування документа.
+- Перевірка налаштувань viewport.
+- Перевірка наявності заголовка сторінки.
+- Перевірка альтернативного тексту зображень.
+
+**JavaScript та TypeScript:**
+
+- Виявлення `console.log`.
+- Пошук інструкцій `debugger`.
+- Виявлення використання `eval`.
+- Перевірка порожніх блоків `catch`.
+
+**CSS:**
+
+- Виявлення надмірного використання `!important`.
+- Пошук порожніх CSS-правил.
+- Виявлення повторюваних селекторів.
+- Перевірка `position: fixed`.
+- Виявлення проблемних конструкцій `outline: none` та `outline: 0`.
+
+### 🛡️ 2. Аналіз безпеки
+
+Окремий інструмент для пошуку потенційно небезпечних конструкцій у вихідному коді.
+
+**JavaScript та TypeScript:**
+
+- `eval()`.
+- `new Function()`.
+- `innerHTML`.
+- `outerHTML`.
+- `insertAdjacentHTML()`.
+- `document.write()`.
+- `dangerouslySetInnerHTML`.
+- `postMessage()` із небезпечним цільовим походженням.
+- Потенційно небезпечне збереження даних у Web Storage.
+
+**HTML:**
+
+- Вбудовані обробники подій.
+- Посилання з протоколом `javascript:`.
+- Підключення скриптів через HTTP.
+- Зовнішні скрипти без атрибута `integrity`.
+- Вбудовані `iframe` без `sandbox`.
+- Посилання з `target="_blank"` без відповідних атрибутів безпеки.
+
+**Особливості аналізу:**
+
+- Розподіл результатів за рівнями ризику.
+- Врахування коментарів та рядків для зменшення хибних спрацювань.
+- Перевірка контексту окремих конструкцій.
+- Можливість переходу до рядка з виявленою проблемою.
+
+> Аналізатор шукає відомі потенційно небезпечні конструкції. Він не замінює професійний аудит безпеки та не гарантує відсутності вразливостей.
+
+### 🌐 3. SEO-аналіз
+
+Інструмент перевірки базових SEO-елементів HTML-документів.
+
+Перевіряються:
+
+- Мова документа.
+- Кодування символів.
+- Налаштування viewport.
+- Наявність заголовка сторінки.
+- Атрибути `alt` у зображеннях.
+
+Мета — допомогти виявити відсутні або неправильно оформлені базові елементи HTML-документа.
+
+### 📁 4. Аналіз структури проєкту
+
+Інструмент аналізу робочого простору Visual Studio Code.
+
+Можливості:
+
+- Пошук файлів у відкритому проєкті.
+- Визначення типів файлів.
+- Підрахунок файлів.
+- Групування за розширеннями.
+- Виключення службових каталогів із пошуку.
+
+Під час аналізу враховуються такі каталоги:
+
+`node_modules`, `.git`, `dist`, `build`, `out`, `.next`, `.nuxt`, `coverage` та інші.
+
+Це допомагає зосередити аналіз на вихідному коді проєкту.
+
+### 🧰 5. Діагностика Visual Studio Code
+
+Розширення використовує систему діагностики VS Code для отримання інформації про помилки та попередження.
+
+Результати можуть містити:
+
+- Помилки.
+- Попередження.
+- Інформаційні повідомлення.
+- Прив'язку проблем до відповідних рядків коду.
+
+### 🖥️ 6. Власна бічна панель
+
+Viktor Dev Assistant має окремий інтерфейс на основі Visual Studio Code Webview API.
+
+У ньому об'єднані інструменти аналізу та відображення результатів.
+
+Особливості:
+
+- Власний інтерфейс розширення.
+- Розподіл інструментів за напрямками.
+- Відображення результатів аналізу.
+- Класифікація проблем за рівнями важливості.
+- Перехід до відповідного місця у вихідному коді.
+
+---
+
+## 🧠 Архітектура аналізу
+
+Розширення використовує декілька напрямків перевірки.
+
+| Напрямок            | Призначення                         | Підтримка                 |
+| ------------------- | ----------------------------------- | ------------------------- |
+| Code Analysis       | Аналіз якості коду                  | HTML, CSS, JS, TS         |
+| Security Analysis   | Пошук небезпечних конструкцій       | HTML, JS, TS              |
+| SEO Analysis        | Перевірка SEO-елементів             | HTML                      |
+| Project Analysis    | Аналіз структури проєкту            | Файли робочого простору   |
+| VS Code Diagnostics | Отримання діагностичних повідомлень | Підтримувані мови VS Code |
+
+### Рівні важливості
+
+Результати аналізу класифікуються за трьома рівнями:
+
+| Рівень    | Значення                   |
+| --------- | -------------------------- |
+| 🔴 High   | Високий рівень важливості  |
+| 🟠 Medium | Середній рівень важливості |
+| 🟢 Low    | Низький рівень важливості  |
+
+Класифікація допомагає швидше визначити, на які проблеми варто звернути увагу насамперед.
+
+---
+
+## 💻 Підтримувані технології
+
+| Технологія | Аналіз коду | Безпека | SEO |
+| ---------- | :---------: | :-----: | :-: |
+| HTML       |     ✅      |   ✅    | ✅  |
+| CSS        |     ✅      |    —    |  —  |
+| JavaScript |     ✅      |   ✅    |  —  |
+| TypeScript |     ✅      |   ✅    |  —  |
+| JSX        |     ✅      |   ✅    |  —  |
+| TSX        |     ✅      |   ✅    |  —  |
+
+---
+
+## 🖼️ Інтерфейс
+
+Розширення має власну бічну панель у Visual Studio Code.
+
+Тут можна буде розмістити скриншоти:
+
+- Головний інтерфейс Viktor Dev Assistant.
+- Результати аналізу коду.
+- Результати перевірки безпеки.
+- Результати SEO-аналізу.
+- Аналіз структури проєкту.
+
+_Скриншоти будуть додані після підготовки зображень інтерфейсу._
+
+---
+
+## ⚙️ Встановлення
+
+### Варіант 1. Встановлення з VSIX
+
+Для встановлення готового розширення необхідний файл `.vsix`.
+
+1. Відкрий Visual Studio Code.
+2. Перейди до розділу Extensions.
+3. Натисни меню з трьома крапками.
+4. Вибери `Install from VSIX...`.
+5. Вкажи файл Viktor Dev Assistant `.vsix`.
+6. Після встановлення відкрий бічну панель розширення.
+
+### Варіант 2. Збірка з вихідного коду
+
+Клонуй репозиторій:
+
+```bash
+git clone https://github.com/ViktorPro1/Viktor-Dev-Assistant.git
+```
+
+Перейди до каталогу:
+
+```bash
+cd Viktor-Dev-Assistant
+```
+
+Встанови залежності:
+
+```bash
+npm install
+```
+
+Виконай компіляцію:
+
+```bash
+npm run compile
+```
+
+Створи пакет розширення:
+
+```bash
+npx @vscode/vsce package
+```
+
+У результаті буде створено файл `.vsix`, який можна встановити у Visual Studio Code.
+
+---
+
+## 🛠️ Робота з розширенням
+
+Після встановлення:
+
+1. Запусти Visual Studio Code.
+2. Відкрий будь-який проєкт на своєму комп'ютері.
+3. Відкрий бічну панель Viktor Dev Assistant.
+4. Вибери необхідний напрямок аналізу.
+5. Переглянь результати перевірки.
+6. За потреби перейди до відповідного рядка коду.
+
+Розширення призначене для роботи з різними проєктами, а не лише з власним репозиторієм.
+
+---
+
+## 🧩 Технології
+
+Проєкт створюється з використанням таких технологій:
+
+| Технологія             | Призначення               |
+| ---------------------- | ------------------------- |
+| TypeScript             | Основна мова розробки     |
+| Visual Studio Code API | Інтеграція з редактором   |
+| Webview API            | Створення інтерфейсу      |
+| Node.js                | Середовище розробки       |
+| npm                    | Керування залежностями    |
+| Git                    | Контроль версій           |
+| GitHub                 | Зберігання вихідного коду |
+
+---
+
+## 📂 Структура проєкту
+
+```text
+viktor-dev-assistant/
+│
+├── resources/
+│   └── icon.svg
+│
+├── src/
+│   ├── extension.ts
+│   │
+│   └── test/
+│       └── extension.test.ts
+│
+├── .vscode/
+│   ├── extensions.json
+│   ├── launch.json
+│   ├── settings.json
+│   └── tasks.json
+│
+├── .gitignore
+├── .vscodeignore
+├── .vscode-test.mjs
+├── CHANGELOG.md
+├── eslint.config.mjs
+├── package.json
+├── package-lock.json
+├── README.md
+└── tsconfig.json
+```
+
+---
+
+## 🔐 Безпека та обмеження
+
+Під час розробки враховуються механізми безпеки Visual Studio Code Webview.
+
+Зокрема:
+
+- Content Security Policy (CSP).
+- Використання nonce для дозволених скриптів.
+- Обмеження локальних ресурсів Webview.
+- Використання обробників подій через `addEventListener`.
+- Перевірка потенційно небезпечних конструкцій у вихідному коді.
+
+Результати статичного аналізу залежать від правил перевірки та не є абсолютною гарантією безпеки програмного забезпечення.
+
+---
+
+## 🗺️ Розвиток проєкту
+
+Viktor Dev Assistant продовжує розвиватися.
+
+Серед напрямків подальшої роботи:
+
+- 🤖 AI-асистент для роботи з кодом.
+- 💡 Інтелектуальне пояснення помилок.
+- 🛠️ Пропозиції автоматичного виправлення коду.
+- 📊 Розширені звіти аналізу.
+- 🔎 Глибша діагностика вебпроєктів.
+- 🧪 Розширення тестового покриття.
+- ⚡ Оптимізація швидкодії на великих проєктах.
+- 🧩 Нові інструменти для розробників.
+
+Це напрямки розвитку, а не перелік уже реалізованих можливостей.
+
+---
+
+## 🐛 Повідомлення про проблеми
+
+Якщо ти знайшов помилку, маєш пропозицію або хочеш запропонувати нову можливість:
+
+1. Відкрий репозиторій GitHub.
+2. Перейди до розділу Issues.
+3. Створи нове повідомлення.
+4. Опиши проблему або свою пропозицію.
+
+Будь-які конструктивні пропозиції щодо розвитку проєкту вітаються.
+
+---
+
+## 📌 Репозиторій
+
+\<p align="center"> \<a href="[https://github.com/ViktorPro1/Viktor-Dev-Assistant](https://github.com/ViktorPro1/Viktor-Dev-Assistant)"> \<img src="[https://img.shields.io/badge/GitHub-Viktor--Dev--Assistant-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Viktor--Dev--Assistant-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub Repository"> \</a> \</p>
+
+\<p align="center"> \<a href="[https://github.com/ViktorPro1/Viktor-Dev-Assistant](https://github.com/ViktorPro1/Viktor-Dev-Assistant)">Переглянути вихідний код на GitHub\</a> \</p>
+
+---
+
+## 👨‍💻 Автор
+
+**Viktor**
+
+Автор і розробник Viktor Dev Assistant.
+
+Незалежний проєкт, створений для вдосконалення власних інструментів розробки та підвищення якості роботи з програмним кодом.
+
+---
+
+\<p align="center">
+&#x20; \<strong>Viktor Dev Assistant\</strong>
+&#x20; \<br>
+&#x20; Більше контролю над кодом. Більше впевненості у проєктах.
+&#x20; \<br>\<br>
+&#x20; ⭐ Якщо проєкт тобі цікавий — підтримай його зіркою на GitHub.
+\</p>
