@@ -6,23 +6,19 @@
 
 Мета проєкту — створити універсальний інструмент, який допомагає розробнику краще розуміти свій код, знаходити проблеми, оцінювати якість реалізації та контролювати стан вебпроєктів.
 
-\<p align="center">
-&#x20; \<img src="resources/icon.svg" alt="Viktor Dev Assistant" width="120">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Status-Active%20Development-2EA44F?style=for-the-badge" alt="Active Development">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/Platform-Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)" alt="Visual Studio Code">
-&#x20; \<img src="[https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)" alt="TypeScript">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Active%20Development-2EA44F?style=for-the-badge](https://img.shields.io/badge/Status-Active%20Development-2EA44F?style=for-the-badge)" alt="Active Development">
-\</p>
-
-\<p align="center">
-&#x20; \<a href="#-можливості">Можливості\</a> •
-&#x20; \<a href="#-архітектура-аналізу">Аналіз\</a> •
-&#x20; \<a href="#-встановлення">Встановлення\</a> •
-&#x20; \<a href="#-технології">Технології\</a> •
-&#x20; \<a href="#-розвиток-проєкту">Розвиток\</a>
-\</p>
+<p align="center">
+  <a href="#-можливості">Можливості</a> •
+  <a href="#-архітектура-аналізу">Аналіз</a> •
+  <a href="#-встановлення">Встановлення</a> •
+  <a href="#-технології">Технології</a> •
+  <a href="#-розвиток-проєкту">Розвиток</a>
+</p>
 
 ---
 
@@ -403,9 +399,9 @@ Viktor Dev Assistant продовжує розвиватися.
 
 ## 📌 Репозиторій
 
-\<p align="center"> \<a href="[https://github.com/ViktorPro1/Viktor-Dev-Assistant](https://github.com/ViktorPro1/Viktor-Dev-Assistant)"> \<img src="[https://img.shields.io/badge/GitHub-Viktor--Dev--Assistant-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Viktor--Dev--Assistant-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub Repository"> \</a> \</p>
+<p align="center"> <a href="https://github.com/ViktorPro1/Viktor-Dev-Assistant"> <img src="https://img.shields.io/badge/GitHub-Viktor--Dev--Assistant-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"> </a> </p>
 
-\<p align="center"> \<a href="[https://github.com/ViktorPro1/Viktor-Dev-Assistant](https://github.com/ViktorPro1/Viktor-Dev-Assistant)">Переглянути вихідний код на GitHub\</a> \</p>
+<p align="center"> <a href="https://github.com/ViktorPro1/Viktor-Dev-Assistant">Переглянути вихідний код на GitHub</a> </p>
 
 ---
 
@@ -419,10 +415,10 @@ Viktor Dev Assistant продовжує розвиватися.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Viktor Dev Assistant\</strong>
-&#x20; \<br>
-&#x20; Більше контролю над кодом. Більше впевненості у проєктах.
-&#x20; \<br>\<br>
-&#x20; ⭐ Якщо проєкт тобі цікавий — підтримай його зіркою на GitHub.
-\</p>
+<p align="center">
+  <strong>Viktor Dev Assistant</strong>
+  <br>
+  Більше контролю над кодом. Більше впевненості у проєктах.
+  <br><br>
+  ⭐ Якщо проєкт тобі цікавий — підтримай його зіркою на GitHub.
+</p>
